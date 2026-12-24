@@ -10,6 +10,7 @@ Miris enables creators to build better 3D experiences across all devices anywher
 | [FiftyOne](https://github.com/Miris-Inc/miris-fiftyone) | Destination | Released (built into FiftyOne ≥ 1.21) | FiftyOne 1.21+ |
 | [Unity SDK](https://github.com/Miris-Inc/miris-unity-sdk) | SDK | Released | ![latest](https://img.shields.io/github/v/release/Miris-Inc/miris-unity-sdk?display_name=tag&label=) |
 | [ComfyUI](https://github.com/Miris-Inc/miris-comfyui) | DCC | Released | ![latest](https://img.shields.io/github/v/release/Miris-Inc/miris-comfyui?display_name=tag&label=) |
+| [Pascal](https://github.com/Miris-Inc/miris-pascal) | Destination | Released | ![latest](https://img.shields.io/github/v/release/Miris-Inc/miris-pascal?display_name=tag&label=) |
 
 ### Tools
 
